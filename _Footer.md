@@ -1,0 +1,1 @@
+<span style="text-align: center;">the &copy;copyright reserved by little-boy52</span>
